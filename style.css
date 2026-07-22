@@ -56,6 +56,14 @@ nav a:hover{
     margin-bottom: 4px;
 }
 
+#contact a{
+    text-decoration: none;
+}
+
+#contact a:hover{
+    text-decoration: underline;
+}
+
 /* Button */
 .btn{
     display:inline-block;
